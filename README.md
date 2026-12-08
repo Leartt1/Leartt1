@@ -9,8 +9,8 @@ full-stack systems around them.
   in Albanian or send a photo; the agent searches, compares and checks orders through its own MCP server.
   Per-message permission tickets mean the model cannot choose whose data it reads. Built with Claude Code
   agents under my direction.
-- **Shopguard MCP**: an open-source, permission-aware MCP server for shopping agents, in Python: signed
-  tickets, scopes, call caps, an audit log, and an eval suite with Albanian test cases. Public release soon.
+- **[Shopguard MCP](https://github.com/Leartt1/shopguard-mcp)**: an open-source, permission-aware MCP server for shopping agents, in Python: signed
+  tickets, scopes, call caps, an audit log, and an eval suite with Albanian test cases.
 
 **Before that**
 
